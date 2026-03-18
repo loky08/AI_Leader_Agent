@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+db/
+*.faiss
+*.pkl
+.vscode/
+.idea/

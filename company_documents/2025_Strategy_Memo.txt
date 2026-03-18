@@ -1,0 +1,13 @@
+Classification: INTERNAL / CONFIDENTIAL
+Date: November 2, 2025
+
+SUBJECT: THE 2026 PIVOT & COMPETITIVE LANDSCAPE
+
+1. Strategic Shift:
+We are officially sunsetting the "Home-Bot" line by December 31, 2025. Despite contributing $12M in Q3, the margins are too thin (12%) compared to our Industrial AI division (64%). We will reassign the 45 engineers from Home-Bot to the Healthcare Logistics team.
+
+2. Target Acquisition:
+The Board of Directors is currently evaluating a hostile takeover of "NanoDrive Systems," a small startup specializing in rare-earth magnet recycling. This is a direct response to the APAC supply chain delays mentioned in the Q3 Financial Report. If successful, this reduces our magnet costs by 30% by mid-2026.
+
+3. The "CyberCore" Threat:
+Our main competitor, CyberCore Systems, is rumored to be launching "Zenith-1," a robot that uses a MoE (Mixture of Experts) architecture. To counter this, our Agentic AI must prioritize "Real-Time Web-Search Augmentation." Our agents must be able to check global shipping prices and electricity costs in real-time to optimize robot pathfinding for clients.
